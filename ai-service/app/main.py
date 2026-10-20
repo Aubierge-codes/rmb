@@ -21,6 +21,8 @@ from .retrieval import retrieve
 from .sessions import add_turn, get_session
 from .store import get_store
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("rmb.chat")
 PH = flows.PH
